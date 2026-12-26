@@ -1,4 +1,5 @@
-// Render satu video: node shared/render.mjs videos/<slug> [--audio]
+// Render satu video: node shared/render.mjs indo/<slug> [--audio]
+//                    node shared/render.mjs inggris/<slug> [--audio]
 // Playwright Chromium headless 1080x1920, seek(t) tiap frame 30fps,
 // screenshot CDP -> pipe ffmpeg libx264. Audio opsional via kit Kokoro bila ada.
 import { chromium } from 'playwright';
@@ -10,10 +11,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const slug = process.argv[2]?.replace(/^videos\//, '').replace(/\/$/, '');
-if (!slug) { console.error('pakai: node shared/render.mjs videos/<slug> [--audio]'); process.exit(1); }
+const rel = process.argv[2]?.replace(/\/$/, '');
+if (!rel || !/^(indo|inggris|videos)\/[a-z0-9-]+$/.test(rel)) {
+  console.error('pakai: node shared/render.mjs indo/<slug> | inggris/<slug> [--audio]'); process.exit(1);
+}
+const slug = rel.split('/')[1];
 const wantAudio = process.argv.includes('--audio');
-const out = path.join(root, 'videos', slug, `${slug}.mp4`);
+const out = path.join(root, rel, `${slug}.mp4`);
 const FPS = 30;
 
 const mime = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.txt': 'text/plain' };
@@ -33,11 +37,11 @@ const browser = await chromium.launch({
   args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'],
 });
 const page = await browser.newPage({ viewport: { width: 540, height: 960 }, deviceScaleFactor: 2 });
-await page.goto(`http://127.0.0.1:${port}/shared/index.html?v=${slug}&render=1`);
+await page.goto(`http://127.0.0.1:${port}/shared/index.html?v=${encodeURIComponent(rel)}&render=1`);
 await page.waitForFunction(() => window.__ready === true, null, { timeout: 60000 });
 const duration = await page.evaluate(() => window.__duration);
 const frames = Math.ceil(duration * FPS);
-console.log(`${slug}: ${duration.toFixed(2)}s, ${frames} frame`);
+console.log(`${rel}: ${duration.toFixed(2)}s, ${frames} frame`);
 
 const ff = spawn('ffmpeg', ['-y', '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-',
   '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'medium',

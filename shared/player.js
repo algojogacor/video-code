@@ -4,7 +4,10 @@ import * as THREE from 'three';
 import { makeHelpers } from './helpers.js';
 
 const params = new URLSearchParams(location.search);
-const slug = params.get('v') || location.pathname.split('/').filter(Boolean).slice(-2, -1)[0];
+const parts = location.pathname.split('/').filter(Boolean);
+const fromPath = (parts.length >= 3 && ['indo', 'inggris'].includes(parts[parts.length - 3]))
+  ? parts.slice(-3, -1).join('/') : parts.slice(-2, -1)[0];
+const slug = params.get('v') || fromPath; // '<bahasa>/<slug>'
 
 const canvas = document.getElementById('c');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
@@ -33,7 +36,7 @@ const captionEl = document.getElementById('caption');
 const H = makeHelpers(THREE);
 
 async function boot() {
-  const base = slug ? `../videos/${slug}/` : './';
+  const base = slug ? (slug.includes('/') ? `../${slug}/` : `../videos/${slug}/`) : './';
   const [mod, script] = await Promise.all([
     import(`${base}scene.js`),
     fetch(`${base}script.json`).then(r => r.json()).catch(() => ({ captions: [] })),
