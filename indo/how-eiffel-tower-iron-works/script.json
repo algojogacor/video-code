@@ -1,0 +1,272 @@
+{
+  "duration": 38.4,
+  "sentences": [
+    {
+      "text": "Menara Eiffel kalau dilelehkan cuma setebal enam senti.",
+      "start": 0,
+      "end": 3.35
+    },
+    {
+      "text": "Padahal besinya tujuh ribu tiga ratus ton.",
+      "start": 3.4,
+      "end": 6.05
+    },
+    {
+      "text": "Kok bisa besi setipis itu berdiri tiga ratus meter?",
+      "start": 6.1,
+      "end": 9.25
+    },
+    {
+      "text": "Besi cor itu banyak karbonnya, jadi dihantam langsung patah.",
+      "start": 9.3,
+      "end": 12.65
+    },
+    {
+      "text": "Makanya dilelehkan, diaduk manual, biar karbonnya terbakar.",
+      "start": 12.7,
+      "end": 16.15
+    },
+    {
+      "text": "Hasilnya besi ulet, dihantam cuma bengkok.",
+      "start": 16.2,
+      "end": 18.75
+    },
+    {
+      "text": "Terus bentuknya: kotak gampang miring, segitiga enggak.",
+      "start": 18.8,
+      "end": 22.15
+    },
+    {
+      "text": "Delapan belas ribu potong, dikunci dua setengah juta paku keling.",
+      "start": 22.2,
+      "end": 26.45
+    },
+    {
+      "text": "Dipasang panas, begitu dingin pakunya menyusut dan menjepit sendiri.",
+      "start": 26.5,
+      "end": 30.05
+    },
+    {
+      "text": "Angin kencang tinggal lewat, puncaknya goyang paling sembilan senti.",
+      "start": 30.1,
+      "end": 33.55
+    },
+    {
+      "text": "Jadi yang bikin kuat bukan tebalnya, tapi susunannya.",
+      "start": 33.6,
+      "end": 36.45
+    },
+    {
+      "text": "Sisanya cuma udara.",
+      "start": 36.5,
+      "end": 38.4
+    }
+  ],
+  "captions": [
+    {
+      "text": "Menara Eiffel",
+      "start": 0,
+      "end": 0.91
+    },
+    {
+      "text": "kalau dilelehkan",
+      "start": 0.91,
+      "end": 1.98
+    },
+    {
+      "text": "cuma setebal",
+      "start": 1.98,
+      "end": 2.74
+    },
+    {
+      "text": "6 senti",
+      "start": 2.74,
+      "end": 3.4
+    },
+    {
+      "text": "Padahal besinya",
+      "start": 3.4,
+      "end": 4.46
+    },
+    {
+      "text": "7.300 ton",
+      "start": 4.46,
+      "end": 6.1
+    },
+    {
+      "text": "Kok bisa",
+      "start": 6.1,
+      "end": 6.6
+    },
+    {
+      "text": "besi setipis itu",
+      "start": 6.6,
+      "end": 7.76
+    },
+    {
+      "text": "berdiri 300 meter?",
+      "start": 7.76,
+      "end": 9.3
+    },
+    {
+      "text": "Besi cor itu",
+      "start": 9.3,
+      "end": 10.1
+    },
+    {
+      "text": "banyak karbonnya,",
+      "start": 10.1,
+      "end": 11.21
+    },
+    {
+      "text": "jadi dihantam",
+      "start": 11.21,
+      "end": 12.01
+    },
+    {
+      "text": "langsung patah",
+      "start": 12.01,
+      "end": 12.7
+    },
+    {
+      "text": "Makanya dilelehkan,",
+      "start": 12.7,
+      "end": 13.94
+    },
+    {
+      "text": "diaduk manual,",
+      "start": 13.94,
+      "end": 15.05
+    },
+    {
+      "text": "biar karbonnya",
+      "start": 15.05,
+      "end": 15.74
+    },
+    {
+      "text": "terbakar",
+      "start": 15.74,
+      "end": 16.2
+    },
+    {
+      "text": "Hasilnya besi ulet,",
+      "start": 16.2,
+      "end": 17.63
+    },
+    {
+      "text": "dihantam",
+      "start": 17.63,
+      "end": 18.11
+    },
+    {
+      "text": "cuma bengkok",
+      "start": 18.11,
+      "end": 18.8
+    },
+    {
+      "text": "Terus bentuknya:",
+      "start": 18.8,
+      "end": 19.92
+    },
+    {
+      "text": "kotak gampang",
+      "start": 19.92,
+      "end": 20.55
+    },
+    {
+      "text": "miring,",
+      "start": 20.55,
+      "end": 21.19
+    },
+    {
+      "text": "segitiga enggak",
+      "start": 21.19,
+      "end": 22.2
+    },
+    {
+      "text": "18 ribu potong,",
+      "start": 22.2,
+      "end": 24.07
+    },
+    {
+      "text": "dikunci 2,5 juta",
+      "start": 24.07,
+      "end": 25.77
+    },
+    {
+      "text": "paku keling",
+      "start": 25.77,
+      "end": 26.5
+    },
+    {
+      "text": "Dipasang panas,",
+      "start": 26.5,
+      "end": 27.49
+    },
+    {
+      "text": "begitu dingin",
+      "start": 27.49,
+      "end": 28.2
+    },
+    {
+      "text": "pakunya menyusut",
+      "start": 28.2,
+      "end": 29.06
+    },
+    {
+      "text": "dan menjepit sendiri",
+      "start": 29.06,
+      "end": 30.1
+    },
+    {
+      "text": "Angin kencang",
+      "start": 30.1,
+      "end": 30.73
+    },
+    {
+      "text": "tinggal lewat,",
+      "start": 30.73,
+      "end": 31.67
+    },
+    {
+      "text": "puncaknya goyang",
+      "start": 31.67,
+      "end": 32.45
+    },
+    {
+      "text": "paling 9 senti",
+      "start": 32.45,
+      "end": 33.6
+    },
+    {
+      "text": "Jadi yang",
+      "start": 33.6,
+      "end": 34.03
+    },
+    {
+      "text": "bikin kuat",
+      "start": 34.03,
+      "end": 34.6
+    },
+    {
+      "text": "bukan tebalnya,",
+      "start": 34.6,
+      "end": 35.6
+    },
+    {
+      "text": "tapi susunannya",
+      "start": 35.6,
+      "end": 36.5
+    },
+    {
+      "text": "Sisanya",
+      "start": 36.5,
+      "end": 37.21
+    },
+    {
+      "text": "cuma udara",
+      "start": 37.21,
+      "end": 38.4
+    }
+  ]
+}

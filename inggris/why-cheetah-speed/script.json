@@ -1,0 +1,342 @@
+{
+ "duration": 37,
+ "sentences": [
+  {
+   "text": "The fastest animal on land barely touches land.",
+   "start": 0,
+   "end": 2.65
+  },
+  {
+   "text": "Try building one.",
+   "start": 2.85,
+   "end": 3.75
+  },
+  {
+   "text": "You build a long-legged cat.",
+   "start": 3.95,
+   "end": 5.5
+  },
+  {
+   "text": "But legs only reach so far.",
+   "start": 5.7,
+   "end": 7.3
+  },
+  {
+   "text": "So you turn the spine into a spring.",
+   "start": 7.5,
+   "end": 9.55
+  },
+  {
+   "text": "Now one stride covers twenty-three feet.",
+   "start": 9.75,
+   "end": 12.1
+  },
+  {
+   "text": "But at that speed, paws slip.",
+   "start": 12.3,
+   "end": 14.05
+  },
+  {
+   "text": "So you leave the claws out, like cleats.",
+   "start": 14.25,
+   "end": 16.35
+  },
+  {
+   "text": "But dinner keeps turning.",
+   "start": 16.55,
+   "end": 17.85
+  },
+  {
+   "text": "So you add a fluffy tail that grabs the air.",
+   "start": 18.05,
+   "end": 20.6
+  },
+  {
+   "text": "But the eyes can't lose it.",
+   "start": 20.8,
+   "end": 22.35
+  },
+  {
+   "text": "So you stretch the balance canals, unlike any other cat measured.",
+   "start": 22.55,
+   "end": 25.65
+  },
+  {
+   "text": "But running takes air.",
+   "start": 25.85,
+   "end": 27.15
+  },
+  {
+   "text": "So you widen the nose and shrink the teeth.",
+   "start": 27.35,
+   "end": 29.7
+  },
+  {
+   "text": "Now it's in the air more than on the ground.",
+   "start": 29.9,
+   "end": 32.6
+  },
+  {
+   "text": "You just built a cheetah.",
+   "start": 32.8,
+   "end": 34.3
+  },
+  {
+   "text": "No.",
+   "start": 34.6,
+   "end": 35.2
+  },
+  {
+   "text": "God did.",
+   "start": 35.45,
+   "end": 36.4
+  }
+ ],
+ "captions": [
+  {
+   "text": "The fastest animal",
+   "start": 0,
+   "end": 0.99
+  },
+  {
+   "text": "on land",
+   "start": 0.99,
+   "end": 1.47
+  },
+  {
+   "text": "barely touches",
+   "start": 1.47,
+   "end": 2.27
+  },
+  {
+   "text": "land.",
+   "start": 2.27,
+   "end": 2.85
+  },
+  {
+   "text": "Try building",
+   "start": 2.85,
+   "end": 3.46
+  },
+  {
+   "text": "one.",
+   "start": 3.46,
+   "end": 3.95
+  },
+  {
+   "text": "You build a",
+   "start": 3.95,
+   "end": 4.61
+  },
+  {
+   "text": "long-legged cat.",
+   "start": 4.61,
+   "end": 5.7
+  },
+  {
+   "text": "But legs only",
+   "start": 5.7,
+   "end": 6.5
+  },
+  {
+   "text": "reach so far.",
+   "start": 6.5,
+   "end": 7.5
+  },
+  {
+   "text": "So you turn",
+   "start": 7.5,
+   "end": 8.17
+  },
+  {
+   "text": "the spine",
+   "start": 8.17,
+   "end": 8.74
+  },
+  {
+   "text": "into a spring.",
+   "start": 8.74,
+   "end": 9.75
+  },
+  {
+   "text": "Now one stride",
+   "start": 9.75,
+   "end": 10.6
+  },
+  {
+   "text": "covers",
+   "start": 10.6,
+   "end": 11.05
+  },
+  {
+   "text": "twenty-three feet.",
+   "start": 11.05,
+   "end": 12.3
+  },
+  {
+   "text": "But at that",
+   "start": 12.3,
+   "end": 12.98
+  },
+  {
+   "text": "speed,",
+   "start": 12.98,
+   "end": 13.42
+  },
+  {
+   "text": "paws slip.",
+   "start": 13.42,
+   "end": 14.25
+  },
+  {
+   "text": "So you leave",
+   "start": 14.25,
+   "end": 14.92
+  },
+  {
+   "text": "the claws out,",
+   "start": 14.92,
+   "end": 15.68
+  },
+  {
+   "text": "like cleats.",
+   "start": 15.68,
+   "end": 16.55
+  },
+  {
+   "text": "But dinner",
+   "start": 16.55,
+   "end": 17.11
+  },
+  {
+   "text": "keeps turning.",
+   "start": 17.11,
+   "end": 18.05
+  },
+  {
+   "text": "So you add",
+   "start": 18.05,
+   "end": 18.68
+  },
+  {
+   "text": "a fluffy tail",
+   "start": 18.68,
+   "end": 19.45
+  },
+  {
+   "text": "that grabs",
+   "start": 19.45,
+   "end": 20.07
+  },
+  {
+   "text": "the air.",
+   "start": 20.07,
+   "end": 20.8
+  },
+  {
+   "text": "But the eyes",
+   "start": 20.8,
+   "end": 21.53
+  },
+  {
+   "text": "can't lose it.",
+   "start": 21.53,
+   "end": 22.55
+  },
+  {
+   "text": "So you stretch",
+   "start": 22.55,
+   "end": 23.24
+  },
+  {
+   "text": "the balance canals,",
+   "start": 23.24,
+   "end": 24.14
+  },
+  {
+   "text": "unlike any",
+   "start": 24.14,
+   "end": 24.67
+  },
+  {
+   "text": "other cat",
+   "start": 24.67,
+   "end": 25.16
+  },
+  {
+   "text": "measured.",
+   "start": 25.16,
+   "end": 25.85
+  },
+  {
+   "text": "But running",
+   "start": 25.85,
+   "end": 26.52
+  },
+  {
+   "text": "takes air.",
+   "start": 26.52,
+   "end": 27.35
+  },
+  {
+   "text": "So you widen",
+   "start": 27.35,
+   "end": 28.03
+  },
+  {
+   "text": "the nose",
+   "start": 28.03,
+   "end": 28.52
+  },
+  {
+   "text": "and shrink",
+   "start": 28.52,
+   "end": 29.11
+  },
+  {
+   "text": "the teeth.",
+   "start": 29.11,
+   "end": 29.9
+  },
+  {
+   "text": "Now it's in",
+   "start": 29.9,
+   "end": 30.61
+  },
+  {
+   "text": "the air",
+   "start": 30.61,
+   "end": 31.12
+  },
+  {
+   "text": "more than on",
+   "start": 31.12,
+   "end": 31.89
+  },
+  {
+   "text": "the ground.",
+   "start": 31.89,
+   "end": 32.8
+  },
+  {
+   "text": "You just built",
+   "start": 32.8,
+   "end": 33.65
+  },
+  {
+   "text": "a cheetah.",
+   "start": 33.65,
+   "end": 34.6
+  },
+  {
+   "text": "No.",
+   "start": 34.6,
+   "end": 35.45
+  },
+  {
+   "text": "God did.",
+   "start": 35.45,
+   "end": 36.7
+  }
+ ]
+}

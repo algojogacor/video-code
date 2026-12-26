@@ -1,0 +1,272 @@
+{
+ "duration": 36.4,
+ "sentences": [
+  {
+   "text": "Piston mobilmu berhenti total seratus kali tiap detik.",
+   "start": 0.05,
+   "end": 3.15
+  },
+  {
+   "text": "Padahal mobilnya melaju mulus.",
+   "start": 3.3,
+   "end": 5.2
+  },
+  {
+   "text": "Soalnya piston cuma bisa naik turun, tiap mau balik arah ya berhenti dulu.",
+   "start": 5.35,
+   "end": 9.6
+  },
+  {
+   "text": "Di antara dua titik itu, dia sempat ngebut lima puluh kilometer per jam.",
+   "start": 9.8,
+   "end": 14
+  },
+  {
+   "text": "Pendorongnya gas terbakar, panasnya dua ribu derajat lebih.",
+   "start": 14.2,
+   "end": 17.45
+  },
+  {
+   "text": "Setang piston mengubah dorongan itu jadi putaran.",
+   "start": 17.6,
+   "end": 20.5
+  },
+  {
+   "text": "Anehnya, dari empat langkah, cuma satu yang ngasih tenaga.",
+   "start": 20.65,
+   "end": 23.9
+  },
+  {
+   "text": "Tiga langkah sisanya numpang putaran roda gila, piringan besi yang berat.",
+   "start": 24.05,
+   "end": 28.05
+  },
+  {
+   "text": "Makanya dipasang empat piston, gantian mendorong tiap setengah putaran.",
+   "start": 28.2,
+   "end": 32.2
+  },
+  {
+   "text": "Jadi pistonnya memang berhenti terus, porosnya yang nggak pernah.",
+   "start": 32.35,
+   "end": 36
+  }
+ ],
+ "captions": [
+  {
+   "text": "Piston mobilmu",
+   "start": 0,
+   "end": 0.88
+  },
+  {
+   "text": "berhenti total",
+   "start": 0.88,
+   "end": 1.71
+  },
+  {
+   "text": "seratus kali",
+   "start": 1.71,
+   "end": 2.54
+  },
+  {
+   "text": "tiap detik",
+   "start": 2.54,
+   "end": 3.3
+  },
+  {
+   "text": "Padahal mobilnya",
+   "start": 3.3,
+   "end": 4.28
+  },
+  {
+   "text": "melaju mulus",
+   "start": 4.28,
+   "end": 5.35
+  },
+  {
+   "text": "Soalnya piston",
+   "start": 5.35,
+   "end": 6.05
+  },
+  {
+   "text": "cuma bisa",
+   "start": 6.05,
+   "end": 6.76
+  },
+  {
+   "text": "naik turun",
+   "start": 6.76,
+   "end": 7.39
+  },
+  {
+   "text": "tiap mau",
+   "start": 7.39,
+   "end": 7.76
+  },
+  {
+   "text": "balik arah",
+   "start": 7.76,
+   "end": 8.46
+  },
+  {
+   "text": "ya berhenti dulu",
+   "start": 8.46,
+   "end": 9.8
+  },
+  {
+   "text": "Di antara",
+   "start": 9.8,
+   "end": 10.47
+  },
+  {
+   "text": "dua titik itu",
+   "start": 10.47,
+   "end": 11.4
+  },
+  {
+   "text": "dia sempat ngebut",
+   "start": 11.4,
+   "end": 12.24
+  },
+  {
+   "text": "lima puluh",
+   "start": 12.24,
+   "end": 12.91
+  },
+  {
+   "text": "kilometer per jam",
+   "start": 12.91,
+   "end": 14.2
+  },
+  {
+   "text": "Pendorongnya",
+   "start": 14.2,
+   "end": 14.84
+  },
+  {
+   "text": "gas terbakar",
+   "start": 14.84,
+   "end": 15.58
+  },
+  {
+   "text": "panasnya",
+   "start": 15.58,
+   "end": 16.07
+  },
+  {
+   "text": "dua ribu derajat",
+   "start": 16.07,
+   "end": 17.02
+  },
+  {
+   "text": "lebih",
+   "start": 17.02,
+   "end": 17.6
+  },
+  {
+   "text": "Setang piston",
+   "start": 17.6,
+   "end": 18.27
+  },
+  {
+   "text": "mengubah dorongan",
+   "start": 18.27,
+   "end": 19.26
+  },
+  {
+   "text": "itu jadi putaran",
+   "start": 19.26,
+   "end": 20.65
+  },
+  {
+   "text": "Anehnya, dari",
+   "start": 20.65,
+   "end": 21.45
+  },
+  {
+   "text": "empat langkah",
+   "start": 21.45,
+   "end": 22.2
+  },
+  {
+   "text": "cuma satu",
+   "start": 22.2,
+   "end": 22.85
+  },
+  {
+   "text": "yang ngasih tenaga",
+   "start": 22.85,
+   "end": 24.05
+  },
+  {
+   "text": "Tiga langkah",
+   "start": 24.05,
+   "end": 24.69
+  },
+  {
+   "text": "sisanya numpang",
+   "start": 24.69,
+   "end": 25.49
+  },
+  {
+   "text": "putaran roda gila",
+   "start": 25.49,
+   "end": 26.68
+  },
+  {
+   "text": "piringan besi",
+   "start": 26.68,
+   "end": 27.47
+  },
+  {
+   "text": "yang berat",
+   "start": 27.47,
+   "end": 28.2
+  },
+  {
+   "text": "Makanya dipasang",
+   "start": 28.2,
+   "end": 29.22
+  },
+  {
+   "text": "empat piston",
+   "start": 29.22,
+   "end": 30.02
+  },
+  {
+   "text": "gantian mendorong",
+   "start": 30.02,
+   "end": 30.88
+  },
+  {
+   "text": "tiap setengah",
+   "start": 30.88,
+   "end": 31.57
+  },
+  {
+   "text": "putaran",
+   "start": 31.57,
+   "end": 32.35
+  },
+  {
+   "text": "Jadi pistonnya",
+   "start": 32.35,
+   "end": 33.28
+  },
+  {
+   "text": "memang berhenti",
+   "start": 33.28,
+   "end": 34.21
+  },
+  {
+   "text": "terus, porosnya",
+   "start": 34.21,
+   "end": 35.14
+  },
+  {
+   "text": "yang nggak pernah",
+   "start": 35.14,
+   "end": 36.35
+  }
+ ]
+}

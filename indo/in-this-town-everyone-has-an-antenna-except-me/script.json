@@ -1,0 +1,317 @@
+{
+ "duration": 37.8,
+ "sentences": [
+  {
+   "text": "Di kota ini semua orang punya antena, kecuali aku.",
+   "start": 0,
+   "end": 2.98
+  },
+  {
+   "text": "Makanya cuma aku yang nggak gosong.",
+   "start": 3.1,
+   "end": 4.88
+  },
+  {
+   "text": "Padahal dulu aku iri.",
+   "start": 5.0,
+   "end": 6.58
+  },
+  {
+   "text": "Tukang bakso tahu kamu lapar sebelum kamu lapar.",
+   "start": 6.7,
+   "end": 9.48
+  },
+  {
+   "text": "Pak RT rapat satu kampung tanpa buka mulut.",
+   "start": 9.6,
+   "end": 12.08
+  },
+  {
+   "text": "Kucing juga dapat sinyal, cuma nggak pernah dibalas.",
+   "start": 12.2,
+   "end": 14.88
+  },
+  {
+   "text": "Aku? Mau ngomong aja harus ngetuk pintu.",
+   "start": 15.0,
+   "end": 17.38
+  },
+  {
+   "text": "Antenaku sudah kupesan sembilan tahun lalu.",
+   "start": 17.5,
+   "end": 20.08
+  },
+  {
+   "text": "Terus musim hujan datang.",
+   "start": 20.2,
+   "end": 21.68
+  },
+  {
+   "text": "Petir ternyata suka yang tinggi dan runcing.",
+   "start": 21.8,
+   "end": 23.98
+  },
+  {
+   "text": "Sinyal mati, satu kota panik dalam diam.",
+   "start": 24.1,
+   "end": 26.58
+  },
+  {
+   "text": "Cuma aku yang bisa ngetuk pintu.",
+   "start": 26.7,
+   "end": 28.68
+  },
+  {
+   "text": "\"Copot dulu antenanya.\"",
+   "start": 28.8,
+   "end": 30.28
+  },
+  {
+   "text": "Petirnya jadi bingung.",
+   "start": 30.4,
+   "end": 31.88
+  },
+  {
+   "text": "Besoknya, paketku datang.",
+   "start": 32.0,
+   "end": 33.58
+  },
+  {
+   "text": "Sekarang di kota ini nggak ada yang punya antena, kecuali aku.",
+   "start": 33.7,
+   "end": 37.3
+  }
+ ],
+ "captions": [
+  {
+   "text": "Di kota ini",
+   "start": 0,
+   "end": 0.71
+  },
+  {
+   "text": "semua orang",
+   "start": 0.71,
+   "end": 1.42
+  },
+  {
+   "text": "punya antena",
+   "start": 1.42,
+   "end": 2.13
+  },
+  {
+   "text": "kecuali aku",
+   "start": 2.13,
+   "end": 3.1
+  },
+  {
+   "text": "Makanya cuma aku",
+   "start": 3.1,
+   "end": 4.21
+  },
+  {
+   "text": "yang nggak gosong",
+   "start": 4.21,
+   "end": 5.0
+  },
+  {
+   "text": "Padahal dulu",
+   "start": 5.0,
+   "end": 5.87
+  },
+  {
+   "text": "aku iri",
+   "start": 5.87,
+   "end": 6.7
+  },
+  {
+   "text": "Tukang bakso tahu",
+   "start": 6.7,
+   "end": 7.68
+  },
+  {
+   "text": "kamu lapar",
+   "start": 7.68,
+   "end": 8.36
+  },
+  {
+   "text": "sebelum kamu lapar",
+   "start": 8.36,
+   "end": 9.6
+  },
+  {
+   "text": "Pak RT rapat",
+   "start": 9.6,
+   "end": 10.43
+  },
+  {
+   "text": "satu kampung",
+   "start": 10.43,
+   "end": 11.11
+  },
+  {
+   "text": "tanpa buka mulut",
+   "start": 11.11,
+   "end": 12.2
+  },
+  {
+   "text": "Kucing juga",
+   "start": 12.2,
+   "end": 12.87
+  },
+  {
+   "text": "dapat sinyal",
+   "start": 12.87,
+   "end": 13.54
+  },
+  {
+   "text": "cuma nggak",
+   "start": 13.54,
+   "end": 14.06
+  },
+  {
+   "text": "pernah dibalas",
+   "start": 14.06,
+   "end": 15.0
+  },
+  {
+   "text": "Aku?",
+   "start": 15.0,
+   "end": 15.39
+  },
+  {
+   "text": "Mau ngomong aja",
+   "start": 15.39,
+   "end": 16.38
+  },
+  {
+   "text": "harus ngetuk pintu",
+   "start": 16.38,
+   "end": 17.5
+  },
+  {
+   "text": "Antenaku sudah",
+   "start": 17.5,
+   "end": 18.46
+  },
+  {
+   "text": "kupesan",
+   "start": 18.46,
+   "end": 18.98
+  },
+  {
+   "text": "sembilan tahun lalu",
+   "start": 18.98,
+   "end": 20.2
+  },
+  {
+   "text": "Terus musim",
+   "start": 20.2,
+   "end": 20.94
+  },
+  {
+   "text": "hujan datang",
+   "start": 20.94,
+   "end": 21.8
+  },
+  {
+   "text": "Petir ternyata suka",
+   "start": 21.8,
+   "end": 22.92
+  },
+  {
+   "text": "yang tinggi",
+   "start": 22.92,
+   "end": 23.45
+  },
+  {
+   "text": "dan runcing",
+   "start": 23.45,
+   "end": 24.1
+  },
+  {
+   "text": "Sinyal mati",
+   "start": 24.1,
+   "end": 24.82
+  },
+  {
+   "text": "satu kota panik",
+   "start": 24.82,
+   "end": 25.86
+  },
+  {
+   "text": "dalam diam",
+   "start": 25.86,
+   "end": 26.7
+  },
+  {
+   "text": "Cuma aku",
+   "start": 26.7,
+   "end": 27.41
+  },
+  {
+   "text": "yang bisa",
+   "start": 27.41,
+   "end": 27.97
+  },
+  {
+   "text": "ngetuk pintu",
+   "start": 27.97,
+   "end": 28.8
+  },
+  {
+   "text": "Copot dulu",
+   "start": 28.8,
+   "end": 29.54
+  },
+  {
+   "text": "antenanya",
+   "start": 29.54,
+   "end": 30.4
+  },
+  {
+   "text": "Petirnya",
+   "start": 30.4,
+   "end": 31.05
+  },
+  {
+   "text": "jadi bingung",
+   "start": 31.05,
+   "end": 32.0
+  },
+  {
+   "text": "Besoknya",
+   "start": 32.0,
+   "end": 32.62
+  },
+  {
+   "text": "paketku datang",
+   "start": 32.62,
+   "end": 33.7
+  },
+  {
+   "text": "Sekarang di",
+   "start": 33.7,
+   "end": 34.34
+  },
+  {
+   "text": "kota ini",
+   "start": 34.34,
+   "end": 34.98
+  },
+  {
+   "text": "nggak ada yang",
+   "start": 34.98,
+   "end": 35.62
+  },
+  {
+   "text": "punya antena",
+   "start": 35.62,
+   "end": 36.4
+  },
+  {
+   "text": "kecuali aku",
+   "start": 36.4,
+   "end": 37.8
+  }
+ ]
+}

@@ -18,6 +18,9 @@ Bahasa dibedakan sejak awal di root repo (keputusan Arya 26 Des 2026):
   concurrent selalu campuran bahasa dan beda topik, bukan terjemahan
   duplikat. Mayoritas explainer: hewan, bangunan terkenal, tubuh manusia,
   mesin, bumi/antariksa; sebagian In This Town.
+- `skills/` — skill yang wajib dibaca tiap sesi: `zach-d-films` (format
+  Zack D. Films) dan `code-3d-explainer` (factsheet + bangun bagian demi
+  bagian + QA). Diadaptasikan ke kontrak `scene.js`, tanpa render/TTS.
 - `tools/` — supervisor produksi + validator.
 - `prompts/` — prompt per sesi yang diluncurkan supervisor
   (`indo-<slug>.md` / `inggris-<slug>.md`).
@@ -72,3 +75,19 @@ di workspace Muse); GL=swiftshader hanya fallback.
   "Di kota ini, ... kecuali aku", twist akhir membalik aturan.
 - Anti-cringe: deadpan, tanpa engagement bait, tanpa ceramah moral.
 - Fakta wajib bersumber di factsheet.md; klaim tanpa sumber dibuang.
+- Sesekali Claude mikir topik sendiri: sesi ideasi (tiap topik ke-7)
+  memikirkan 5 sudut alternatif dan memilih yang paling menarik dalam
+  format/bahasa yang sama, dicatat di factsheet + meta (`topic_origin`).
+- Make all better — the audio, the mimic, the visuals, and everything:
+  sebelum DONE, audit + minimal satu putaran refine audio (ritme, jeda,
+  penekanan, cue SFX di script.json), mimic/ekspresi per beat, visual,
+  caption, pacing, dan payoff. Hasil audit ditulis di DONE.md.
+
+## Fallback penyimpanan (tanpa approval)
+Keputusan Arya 26 Des 2026 22.55 WIB: kalau push GitHub tidak memungkinkan
+atau butuh kartu approval, JANGAN minta Arya allow apa pun (ia tidur).
+Kode tetap di VM `~/workspace/video-code` dan supervisor otomatis
+mencadangkannya ke forfh `~/video-code-backup/` via
+`tools/backup-forfh.sh` (ssh/rsync BatchMode, tanpa approval) tiap jumlah
+video selesai berubah atau tiap 30 menit. Push GitHub hanya bila bisa
+tanpa approval; bila gagal, lewati dan coba lagi di cek berikutnya.

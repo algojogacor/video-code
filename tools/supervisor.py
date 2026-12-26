@@ -22,7 +22,8 @@ import fcntl, json, os, shutil, subprocess, time
 
 BASE = '/home/hatch/workspace/video-code'
 CLAUDE = '/home/hatch/workspace/tools/claude-code/node_modules/.bin/claude'
-CONCURRENT = int(os.environ.get('VC_CONCURRENT', '6'))
+CONCURRENT = int(os.environ.get('VC_CONCURRENT', '12'))
+BATCH = int(os.environ.get('VC_BATCH', '4'))  # subagent beda topik per sesi
 EFFORT = os.environ.get('VC_EFFORT', 'high')
 LANGS = ('indo', 'inggris')
 NEED = ['scene.js', 'index.html', 'script.txt', 'script.json',
@@ -147,6 +148,25 @@ bagian demi bagian dengan angka konkret bersumber di factsheet.md (klaim tanpa
 sumber DIBUANG) -> payoff yang membalik hook. Tiap kalimat visual baru yang
 menunjukkan mekanismenya, bukan sekadar dekorasi.'''
         script_lang = 'bahasa Inggris'
+    # Sesekali (keputusan Arya 26 Des 22.54 WIB) Claude disuruh mikir sendiri
+    # topik/sudut apa yang menarik, bukan hanya mengeksekusi antrean.
+    ideasi = ''
+    try:
+        if int(t.get('n', 0)) % 7 == 0:
+            ideasi = '''
+SESI IDEASI TOPIK (sesekali, keputusan Arya): sebelum membangun, pikirkan
+sendiri 5 sudut/topik alternatif yang LEBIH menarik dari topik antrean di
+bawah, dalam format dan bahasa yang sama (hewan, bangunan terkenal, tubuh,
+mesin, bumi/antariksa, atau apa pun yang paradoksnya kuat). Nilai tiap ide:
+hook <2 detik, visual yang bisa dibangun prosedural, fakta bersumber, payoff
+yang membalik hook, dan belum pernah dibuat video lain. Pilih yang terbaik;
+boleh mengganti sudut/topik antrean bila jelas lebih menarik. Catat 5 ide,
+yang dipilih, dan alasannya di factsheet.md + meta.json
+("topic_origin":"claude-ideated" atau "queue"). Jangan memilih topik yang
+faktanya tidak bisa kamu sumberkan.
+'''
+    except Exception:
+        ideasi = ''
     return f'''Kamu membuat KODE satu video vertikal 9:16 (1080x1920, 30fps) murni
 dari code (three.js). TIDAK render video, TIDAK membuat mp4, TIDAK TTS.
 Render dilakukan nanti di laptop Arya. Tugasmu: folder {folder}/ lengkap,
@@ -156,7 +176,7 @@ siap render satu perintah: node shared/render.mjs {folder}
 
 Topik: {title}
 Hook/judul awal: "{hook}"
-{body}
+{ideasi}{body}
 BUAT YANG MENARIK: hook bukan judul generik. Rumuskan hook spesifik berupa
 paradoks, angka mengejutkan, atau taruhan nyata yang langsung dibuktikan
 visual frame pertama dan dijawab payoff di akhir. Judul upload di meta.json
@@ -167,12 +187,35 @@ mid-action, tanpa logo/silence; tiap kalimat gambar baru, beat 1,5-3 detik;
 pattern interrupt 3-5 detik; curiosity loop; ending loop ke hook.
 Caption terbakar 2-3 kata per potongan (di script.json), aman UI.
 Anti-cringe: deadpan, tanpa engagement bait/ceramah/slang dipaksakan.
-Make visuals look better: audit keseluruhan scene sebelum selesai, perbaiki
-yang jelek. Karakter/bangunan prosedural dari primitive, langit biru studio,
-pencahayaan bersih, bayangan lembut. Beda dari video lain: komposisi, palet,
-dan mekanik visual khas topik ini.
+SKILLS (wajib dibaca dan dipakai, keputusan Arya): skills/zach-d-films/SKILL.md
+(format Zack D. Films: hook pertanyaan/paradoks, misconception, "But" twist,
+contoh yang membangun, payoff; slow-motion impact, whip cut, caption 1-3 kata
+sinkron voiceover) dan skills/code-3d-explainer/SKILL.md (factsheet dulu,
+bangun bagian demi bagian, label + fakta satu baris, kamera tour/cutaway,
+QA label/fakta). Adaptasikan ke kontrak scene.js repo ini; JANGAN render,
+JANGAN setup kit/TTS dari skill itu, kode saja.
 
-Baca dulu: README.md, shared/player.js, shared/helpers.js (H: box, sphere,
+MAKE ALL BETTER — the audio, the mimic, the visuals, and everything
+(keputusan Arya: buat yang terbaik, bukan yang sekadar jadi). Sebelum
+DONE.md, audit keseluruhan lalu perbaiki, minimal satu putaran refine:
+- Audio (di kode/naskah, tanpa TTS): ritme kalimat enak diucapkan, jeda dan
+  penekanan ditandai di script.json (field "emphasis"/"pauseAfter" per
+  kalimat bila perlu), cue SFX/musik per beat di script.json field "sfx"
+  (nama cue + waktu, mis. whoosh/impact/ripple), loudness target -14 LUFS
+  dicatat di DONE.md. Voiceover 2,5 kata/detik, tidak ada kalimat kepanjangan.
+- Mimic/ekspresi: karakter/hewan punya pose, gestur, arah pandang, dan
+  ekspresi mulut/mata yang berubah per beat mengikuti emosi kalimat (kaget,
+  mikir, lega, deadpan), bukan patung diam. Gerak antisipasi + follow-through.
+- Visuals: komposisi, palet, pencahayaan bersih, bayangan lembut, langit
+  biru studio, mekanik visual khas topik ini, beda dari video lain; tidak
+  ada objek melayang tanpa alasan, label tidak menutup subjek, teks terbaca
+  di layar HP, aman area UI Shorts/Reels.
+- Everything: hook, pacing, caption sinkron, factsheet bersumber, payoff
+  membalik hook, ending loop, caption upload. Tulis hasil audit + yang
+  diperbaiki di DONE.md; cacat yang masih tersisa ditulis jujur.
+
+Baca dulu: README.md, skills/zach-d-films/SKILL.md,
+skills/code-3d-explainer/SKILL.md, shared/player.js, shared/helpers.js (H: box, sphere,
 cyl, cone, capsule, person, label, ramp, lerp, easeOut/easeInOut/easeBack).
 Kontrak scene.js:
   export function build(THREE, H, {{scene, camera}}) {{
@@ -203,6 +246,50 @@ video lain, shared/, tools/, topics.json. JANGAN git commit/push (orchestrator
 yang push). Selesai = tulis DONE.md lalu berhenti dan laporkan singkat.
 Satu sesi satu video: jangan mulai topik lain.'''
 
+def prompt_batch(topics):
+    """Satu sesi lead men-spawn BATCH subagent paralel, tiap subagent satu
+    topik/folder berbeda (percepatan Arya 26 Des 23.36 WIB)."""
+    parts = []
+    for i, t in enumerate(topics, 1):
+        parts.append(f"===== SUBAGENT {i}: {key(t)} =====\n{prompt(t)}")
+    joined = "\n\n".join(parts)
+    return f"""Kamu LEAD sesi produksi KODE video. WAJIB spawn {len(topics)} subagent
+SEKALIGUS di awal memakai tool Agent/Task (paralel, satu pesan berisi
+{len(topics)} panggilan Agent), tiap subagent mengerjakan SATU topik/folder
+berbeda persis seperti brief-nya di bawah. JANGAN mengerjakan topik-topik ini
+sendiri secara berurutan bila tool subagent tersedia. Tiap subagent hanya
+menulis foldernya sendiri. Setelah semua subagent selesai, verifikasi tiap
+folder: file wajib lengkap, node --check scene.js, script.json valid; perbaiki
+kekurangan kecil sendiri atau spawn subagent perbaikan. Laporkan ringkas
+folder mana yang DONE. Kode saja, TIDAK render/mp4/TTS, JANGAN git push.
+
+{joined}
+"""
+
+def launch_batch(topics, state):
+    first = topics[0]
+    sess = f"vc-{lang_of(first)}-{first['slug']}"
+    for t in topics:
+        os.makedirs(f'{BASE}/{key(t)}', exist_ok=True)
+    os.makedirs(f'{BASE}/prompts', exist_ok=True)
+    pf_name = f"batch-{lang_of(first)}-{first['slug']}.md"
+    open(f'{BASE}/prompts/{pf_name}', 'w').write(prompt_batch(topics))
+    cmd = (f"CLAUDE_STREAM_FIRST_BYTE_TIMEOUT_MS=900000 API_TIMEOUT_MS=1800000 "
+           f"{CLAUDE} --model opus --effort {EFFORT} --name {sess} "
+           f"--permission-mode auto \"$(cat prompts/{pf_name})\"")
+    r = sh('tmux', 'new-session', '-d', '-s', sess, '-c', BASE, cmd)
+    if r.returncode == 0:
+        sh('tmux', 'pipe-pane', '-t', sess, '-o',
+           f"cat >> {BASE}/logs/{lang_of(first)}-{first['slug']}-pane.log")
+        for t in topics:
+            state.setdefault('launched', {})[key(t)] = time.time()
+        state.setdefault('assignments', {})[sess] = [key(t) for t in topics]
+        log(f'launch-batch {sess} subagent={len(topics)} -> {[key(t) for t in topics]}')
+        return True
+    log(f'launch-batch {sess} GAGAL {r.stderr.strip()[:160]}')
+    return False
+
+
 def launch(t, state):
     k = key(t)
     sess = f"vc-{lang_of(t)}-{t['slug']}"
@@ -224,6 +311,24 @@ def launch(t, state):
     log(f'launch {sess} GAGAL {r.stderr.strip()[:160]}')
     return False
 
+def maybe_backup(state, done_count):
+    """Fallback otomatis tanpa approval (Arya 26 Des 22.55 WIB): push GitHub
+    yang tidak memungkinkan / butuh kartu approval TIDAK boleh membuat Arya
+    harus allow apa pun. Kode aman di VM ini dan dicadangkan ke forfh
+    ~/video-code-backup/ via tools/backup-forfh.sh (ssh/rsync, BatchMode).
+    Jalan bila jumlah selesai berubah atau tiap 30 menit. Gagal = catat saja,
+    produksi tidak berhenti."""
+    now = time.time()
+    if (state.get('backup_done_count') == done_count
+            and now - state.get('backup_at', 0) < 1800):
+        return
+    r = sh('bash', f'{BASE}/tools/backup-forfh.sh', timeout=240)
+    state['backup_at'] = now
+    state['backup_done_count'] = done_count
+    state['backup_ok'] = (r.returncode == 0)
+    log(f"backup forfh {'OK' if r.returncode == 0 else 'GAGAL, kode tetap di VM'}"
+        f' (done={done_count})')
+
 def main():
     for lang in LANGS:
         os.makedirs(f'{BASE}/{lang}', exist_ok=True)
@@ -243,6 +348,26 @@ def main():
     act = sessions()
     # Nama sesi baru vc-<bahasa>-<slug>; sesi legacy vc-<slug> dipetakan ke
     # kunci bahasanya supaya topik yang sama tidak diluncurkan dua kali.
+    assignments = state.get('assignments', {})
+    # Sesi yang semua topiknya sudah lengkap: bunuh, bebaskan slot.
+    # (Bug lama: sesi selesai idle tetap dihitung aktif, slot tidak pernah bebas.)
+    still_act = []
+    for s in act:
+        name = s[3:]
+        matched = None
+        for lang in LANGS:
+            if name.startswith(lang + '-'):
+                matched = f'{lang}/{name[len(lang) + 1:]}'
+                break
+        my_keys = assignments.get(s) or [matched or slug_to_key.get(name, name)]
+        if my_keys and all(k in done for k in my_keys):
+            sh('tmux', 'kill-session', '-t', s)
+            assignments.pop(s, None)
+            log(f'sesi selesai dibebaskan {s} ({my_keys})')
+        else:
+            still_act.append(s)
+    act = still_act
+    state['assignments'] = assignments
     act_keys = []
     for s in act:
         name = s[3:]
@@ -251,7 +376,7 @@ def main():
             if name.startswith(lang + '-'):
                 matched = f'{lang}/{name[len(lang) + 1:]}'
                 break
-        act_keys.append(matched or slug_to_key.get(name, name))
+        act_keys.extend(assignments.get(s) or [matched or slug_to_key.get(name, name)])
 
     # Deteksi limit habis dari pane sesi aktif
     limit_hit = []
@@ -262,6 +387,7 @@ def main():
     if limit_hit and len(limit_hit) >= max(1, len(act) // 2):
         state['paused_limit'] = {'at': wib(), 'sessions': limit_hit}
         log(f'LIMIT terdeteksi di {limit_hit}; tidak meluncurkan sesi baru')
+        maybe_backup(state, len(done))
         json.dump(state, open(STATE_F, 'w'), indent=1)
         print(json.dumps({'done': len(done), 'active': act_keys,
                           'paused_limit': True}))
@@ -279,16 +405,19 @@ def main():
         if k in done or k in act_keys:
             continue
         last = launched.get(k, 0)
-        if last and time.time() - last < 1200:
+        if last and time.time() - last < 600:
             continue  # baru diluncurkan, mungkin tmux belum terbaca / baru mati
         todo.append(t)
 
     slots = CONCURRENT - len(act)
     started = []
-    for t in todo[:max(0, slots)]:
-        if launch(t, state):
-            started.append(key(t))
-            time.sleep(20)  # stagger anti API-error saat launch bersamaan
+    want = todo[:max(0, slots) * BATCH]
+    for i in range(0, len(want), BATCH):
+        chunk = want[i:i + BATCH]
+        if launch_batch(chunk, state):
+            started.extend(key(t) for t in chunk)
+            time.sleep(5)  # stagger ringan anti API-error
+    maybe_backup(state, len(done))
     state['done_count'] = len(done)
     state['active'] = act_keys + started
     state['updated'] = wib()

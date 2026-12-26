@@ -1,0 +1,272 @@
+{
+ "duration": 36,
+ "sentences": [
+  {
+   "text": "This quake didn't make the fault. The fault made the quake.",
+   "start": 0,
+   "end": 3.58
+  },
+  {
+   "text": "Start with solid granite, and squeeze.",
+   "start": 3.7,
+   "end": 5.78
+  },
+  {
+   "text": "Tiny cracks open everywhere, evenly, and the rock still holds.",
+   "start": 5.9,
+   "end": 9.28
+  },
+  {
+   "text": "Then a few join up, and the break runs clean through.",
+   "start": 9.4,
+   "end": 12.38
+  },
+  {
+   "text": "Two blocks, one seam: that's a fault.",
+   "start": 12.5,
+   "end": 14.98
+  },
+  {
+   "text": "California's runs eight hundred miles.",
+   "start": 15.1,
+   "end": 17.08
+  },
+  {
+   "text": "Its plates slide about as fast as fingernails grow.",
+   "start": 17.2,
+   "end": 19.98
+  },
+  {
+   "text": "But friction locks the seam, so the rock bends instead.",
+   "start": 20.1,
+   "end": 22.78
+  },
+  {
+   "text": "In 1906, the slip raced north, fifteen times faster than a jumbo jet.",
+   "start": 22.9,
+   "end": 27.78
+  },
+  {
+   "text": "This fence jumped eight and a half feet.",
+   "start": 27.9,
+   "end": 30.28
+  },
+  {
+   "text": "Then friction locked it again.",
+   "start": 30.4,
+   "end": 32.18
+  },
+  {
+   "text": "So that fault is already loading the next quake.",
+   "start": 32.3,
+   "end": 35.6
+  }
+ ],
+ "captions": [
+  {
+   "text": "This quake didn't",
+   "start": 0,
+   "end": 1.1
+  },
+  {
+   "text": "make the fault.",
+   "start": 1.1,
+   "end": 2.09
+  },
+  {
+   "text": "The fault",
+   "start": 2.09,
+   "end": 2.64
+  },
+  {
+   "text": "made the quake.",
+   "start": 2.64,
+   "end": 3.7
+  },
+  {
+   "text": "Start with",
+   "start": 3.7,
+   "end": 4.18
+  },
+  {
+   "text": "solid granite,",
+   "start": 4.18,
+   "end": 5.22
+  },
+  {
+   "text": "and squeeze.",
+   "start": 5.22,
+   "end": 5.9
+  },
+  {
+   "text": "Tiny cracks",
+   "start": 5.9,
+   "end": 6.5
+  },
+  {
+   "text": "open everywhere, evenly,",
+   "start": 6.5,
+   "end": 8.21
+  },
+  {
+   "text": "and the rock",
+   "start": 8.21,
+   "end": 8.81
+  },
+  {
+   "text": "still holds.",
+   "start": 8.81,
+   "end": 9.4
+  },
+  {
+   "text": "Then a few",
+   "start": 9.4,
+   "end": 10.15
+  },
+  {
+   "text": "join up,",
+   "start": 10.15,
+   "end": 10.77
+  },
+  {
+   "text": "and the break",
+   "start": 10.77,
+   "end": 11.52
+  },
+  {
+   "text": "runs clean through.",
+   "start": 11.52,
+   "end": 12.5
+  },
+  {
+   "text": "Two blocks,",
+   "start": 12.5,
+   "end": 13.25
+  },
+  {
+   "text": "one seam:",
+   "start": 13.25,
+   "end": 14
+  },
+  {
+   "text": "that's a fault.",
+   "start": 14,
+   "end": 15.1
+  },
+  {
+   "text": "California's runs",
+   "start": 15.1,
+   "end": 16.14
+  },
+  {
+   "text": "eight hundred miles.",
+   "start": 16.14,
+   "end": 17.2
+  },
+  {
+   "text": "Its plates slide",
+   "start": 17.2,
+   "end": 17.9
+  },
+  {
+   "text": "about as fast",
+   "start": 17.9,
+   "end": 18.83
+  },
+  {
+   "text": "as fingernails grow.",
+   "start": 18.83,
+   "end": 20.1
+  },
+  {
+   "text": "But friction",
+   "start": 20.1,
+   "end": 20.72
+  },
+  {
+   "text": "locks the seam,",
+   "start": 20.72,
+   "end": 21.46
+  },
+  {
+   "text": "so the rock",
+   "start": 21.46,
+   "end": 22.08
+  },
+  {
+   "text": "bends instead.",
+   "start": 22.08,
+   "end": 22.9
+  },
+  {
+   "text": "In 1906,",
+   "start": 22.9,
+   "end": 24.25
+  },
+  {
+   "text": "the slip",
+   "start": 24.25,
+   "end": 24.71
+  },
+  {
+   "text": "raced north,",
+   "start": 24.71,
+   "end": 25.36
+  },
+  {
+   "text": "fifteen times",
+   "start": 25.36,
+   "end": 26.06
+  },
+  {
+   "text": "faster than",
+   "start": 26.06,
+   "end": 26.76
+  },
+  {
+   "text": "a jumbo jet.",
+   "start": 26.76,
+   "end": 27.9
+  },
+  {
+   "text": "This fence jumped",
+   "start": 27.9,
+   "end": 28.75
+  },
+  {
+   "text": "eight and",
+   "start": 28.75,
+   "end": 29.32
+  },
+  {
+   "text": "a half feet.",
+   "start": 29.32,
+   "end": 30.4
+  },
+  {
+   "text": "Then friction",
+   "start": 30.4,
+   "end": 31.12
+  },
+  {
+   "text": "locked it again.",
+   "start": 31.12,
+   "end": 32.3
+  },
+  {
+   "text": "So that fault",
+   "start": 32.3,
+   "end": 33.1
+  },
+  {
+   "text": "is already loading",
+   "start": 33.1,
+   "end": 34.7
+  },
+  {
+   "text": "the next quake.",
+   "start": 34.7,
+   "end": 35.9
+  }
+ ]
+}

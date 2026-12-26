@@ -1,0 +1,307 @@
+{
+ "duration": 35,
+ "sentences": [
+  {
+   "text": "Every thought you have hits a dead end.",
+   "start": 0,
+   "end": 2.2
+  },
+  {
+   "text": "Eighty-six billion brain cells, and where they connect, most never touch.",
+   "start": 2.35,
+   "end": 6.2
+  },
+  {
+   "text": "The gap is about twenty nanometers. The spark can't cross it.",
+   "start": 6.35,
+   "end": 9.6
+  },
+  {
+   "text": "That spark is sodium, pouring in gate after gate.",
+   "start": 9.75,
+   "end": 13.2
+  },
+  {
+   "text": "At the edge, it bursts bubbles holding thousands of molecules.",
+   "start": 13.35,
+   "end": 16.7
+  },
+  {
+   "text": "Those drift over and unlock the next cell.",
+   "start": 16.85,
+   "end": 19.1
+  },
+  {
+   "text": "But one push is worth about a millivolt.",
+   "start": 19.25,
+   "end": 21.5
+  },
+  {
+   "text": "Firing takes about fifteen.",
+   "start": 21.65,
+   "end": 23.4
+  },
+  {
+   "text": "It listens to thousands of connections. Some push back.",
+   "start": 23.55,
+   "end": 26.6
+  },
+  {
+   "text": "Enough yes, it fires.",
+   "start": 26.75,
+   "end": 28.4
+  },
+  {
+   "text": "Too much no, silence.",
+   "start": 28.55,
+   "end": 30.2
+  },
+  {
+   "text": "A wire can only pass it on.",
+   "start": 30.35,
+   "end": 32.2
+  },
+  {
+   "text": "A dead end gets to say no.",
+   "start": 32.35,
+   "end": 34.4
+  }
+ ],
+ "captions": [
+  {
+   "text": "Every thought",
+   "start": 0,
+   "end": 0.75
+  },
+  {
+   "text": "you have",
+   "start": 0.75,
+   "end": 1.26
+  },
+  {
+   "text": "hits a",
+   "start": 1.26,
+   "end": 1.69
+  },
+  {
+   "text": "dead end",
+   "start": 1.69,
+   "end": 2.3
+  },
+  {
+   "text": "86 billion",
+   "start": 2.3,
+   "end": 3.32
+  },
+  {
+   "text": "brain cells",
+   "start": 3.32,
+   "end": 3.97
+  },
+  {
+   "text": "and where",
+   "start": 3.97,
+   "end": 4.53
+  },
+  {
+   "text": "they connect",
+   "start": 4.53,
+   "end": 5.23
+  },
+  {
+   "text": "most never",
+   "start": 5.23,
+   "end": 5.83
+  },
+  {
+   "text": "touch",
+   "start": 5.83,
+   "end": 6.3
+  },
+  {
+   "text": "The gap is",
+   "start": 6.3,
+   "end": 6.95
+  },
+  {
+   "text": "about 20",
+   "start": 6.95,
+   "end": 7.65
+  },
+  {
+   "text": "nanometers",
+   "start": 7.65,
+   "end": 8.25
+  },
+  {
+   "text": "The spark",
+   "start": 8.25,
+   "end": 8.81
+  },
+  {
+   "text": "can't cross it",
+   "start": 8.81,
+   "end": 9.7
+  },
+  {
+   "text": "That spark",
+   "start": 9.7,
+   "end": 10.55
+  },
+  {
+   "text": "is sodium",
+   "start": 10.55,
+   "end": 11.29
+  },
+  {
+   "text": "pouring in",
+   "start": 11.29,
+   "end": 12.09
+  },
+  {
+   "text": "gate after gate",
+   "start": 12.09,
+   "end": 13.3
+  },
+  {
+   "text": "At the edge",
+   "start": 13.3,
+   "end": 13.99
+  },
+  {
+   "text": "it bursts",
+   "start": 13.99,
+   "end": 14.54
+  },
+  {
+   "text": "bubbles",
+   "start": 14.54,
+   "end": 15
+  },
+  {
+   "text": "holding",
+   "start": 15,
+   "end": 15.46
+  },
+  {
+   "text": "thousands of",
+   "start": 15.46,
+   "end": 16.15
+  },
+  {
+   "text": "molecules",
+   "start": 16.15,
+   "end": 16.8
+  },
+  {
+   "text": "Those drift over",
+   "start": 16.8,
+   "end": 17.74
+  },
+  {
+   "text": "and unlock",
+   "start": 17.74,
+   "end": 18.35
+  },
+  {
+   "text": "the next cell",
+   "start": 18.35,
+   "end": 19.2
+  },
+  {
+   "text": "But one push",
+   "start": 19.2,
+   "end": 19.98
+  },
+  {
+   "text": "is worth about",
+   "start": 19.98,
+   "end": 20.82
+  },
+  {
+   "text": "a millivolt",
+   "start": 20.82,
+   "end": 21.6
+  },
+  {
+   "text": "Firing takes",
+   "start": 21.6,
+   "end": 22.5
+  },
+  {
+   "text": "about fifteen",
+   "start": 22.5,
+   "end": 23.5
+  },
+  {
+   "text": "It listens",
+   "start": 23.5,
+   "end": 24.19
+  },
+  {
+   "text": "to thousands of",
+   "start": 24.19,
+   "end": 25.08
+  },
+  {
+   "text": "connections",
+   "start": 25.08,
+   "end": 25.76
+  },
+  {
+   "text": "Some push back",
+   "start": 25.76,
+   "end": 26.7
+  },
+  {
+   "text": "Enough yes",
+   "start": 26.7,
+   "end": 27.64
+  },
+  {
+   "text": "it fires",
+   "start": 27.64,
+   "end": 28.5
+  },
+  {
+   "text": "Too much no",
+   "start": 28.5,
+   "end": 29.51
+  },
+  {
+   "text": "silence",
+   "start": 29.51,
+   "end": 30.3
+  },
+  {
+   "text": "A wire",
+   "start": 30.3,
+   "end": 30.85
+  },
+  {
+   "text": "can only",
+   "start": 30.85,
+   "end": 31.47
+  },
+  {
+   "text": "pass it on",
+   "start": 31.47,
+   "end": 32.3
+  },
+  {
+   "text": "A dead end",
+   "start": 32.3,
+   "end": 33.18
+  },
+  {
+   "text": "gets to",
+   "start": 33.18,
+   "end": 33.82
+  },
+  {
+   "text": "say no",
+   "start": 33.82,
+   "end": 34.5
+  }
+ ]
+}

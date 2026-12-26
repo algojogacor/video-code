@@ -4,7 +4,6 @@ After=network-online.target
 
 [Service]
 Type=oneshot
-User=hatch
 Environment=HOME=/home/hatch
 WorkingDirectory=/home/hatch/workspace/video-code
 ExecStart=/usr/bin/python3 /home/hatch/workspace/video-code/tools/supervisor.py
