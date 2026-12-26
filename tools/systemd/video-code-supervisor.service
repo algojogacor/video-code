@@ -1,0 +1,10 @@
+[Unit]
+Description=Supervisor produksi kode video (Opus High, tanpa render)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/hatch/workspace/video-code
+ExecStart=/usr/bin/python3 /home/hatch/workspace/video-code/tools/supervisor.py
+KillMode=process
+TimeoutStartSec=600

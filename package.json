@@ -1,0 +1,1 @@
+{"dependencies":{"playwright":"^1.49.0","three":"^0.160.0"},"description":"Kode video vertikal pure-code, render di laptop","name":"video-code","private":true,"scripts":{"validate":"node tools/validate.mjs"},"type":"module"}

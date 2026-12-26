@@ -1,0 +1,10 @@
+[Unit]
+Description=Jalankan supervisor kode video tiap 2 menit + saat boot
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=2min
+Persistent=true
+
+[Install]
+WantedBy=timers.target
